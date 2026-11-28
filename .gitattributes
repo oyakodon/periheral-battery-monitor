@@ -1,0 +1,2 @@
+# Windows のチェックアウトでも .editorconfig と同じ改行を使う。
+*.cs text eol=lf
