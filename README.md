@@ -9,7 +9,7 @@
 
 ## ダウンロード
 
-<!-- 準備中 -->
+[Windows x64 版をダウンロード](https://github.com/oyakodon/periheral-battery-monitor/releases/latest/download/PeripheralBatteryMonitor.exe)
 
 ## Windows で起動
 
