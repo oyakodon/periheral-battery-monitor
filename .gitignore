@@ -1,0 +1,41 @@
+# .NET のビルド・発行・テストの出力
+[Bb]in/
+[Oo]bj/
+artifacts/
+publish/
+TestResults/
+*.binlog
+*.pdb
+*.exe
+
+# IDE とユーザー固有の設定
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.pubxml
+*.pubxml.user
+Directory.Build.rsp.user
+Thumbs.db
+.DS_Store
+
+# ローカル設定、機器の通信キャプチャ、診断ログ
+settings.json
+settings.json.tmp
+.env
+.env.*
+local/
+captures/
+diagnostics/
+*.log
+*.etl
+*.dmp
+*.pcap
+*.pcapng
+
+# ローカルの署名鍵と証明書
+*.pfx
+*.p12
+*.snk
+*.key
