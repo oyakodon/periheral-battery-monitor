@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net10.0-windows10.0.22000.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ApplicationManifest>app.manifest</ApplicationManifest>
+  </PropertyGroup>
+  <!-- 単体起動時は GUI のみ表示する。dotnet run ではコンソールホストを使い、アプリに Ctrl+C が届くようにする。 -->
+  <Target Name="RunWithConsoleHost" BeforeTargets="ComputeRunArguments">
+    <PropertyGroup>
+      <RunCommand Condition="'$(DOTNET_HOST_PATH)' != ''">$(DOTNET_HOST_PATH)</RunCommand>
+      <RunCommand Condition="'$(DOTNET_HOST_PATH)' == ''">dotnet</RunCommand>
+      <RunArguments>exec &quot;$(TargetPath)&quot; $(StartArguments)</RunArguments>
+    </PropertyGroup>
+  </Target>
+</Project>
